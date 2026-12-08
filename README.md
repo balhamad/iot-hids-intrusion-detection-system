@@ -125,14 +125,6 @@ Reasons:
 
 ---
 
-## 👥 Contributors
-
-This project was developed as part of a **Network Security course**.
-
-* Focus contribution: **Dashboard development, visualization, and system presentation**
-
----
-
 ## ⭐ Why This Project Matters
 
 This project demonstrates:
